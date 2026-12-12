@@ -58,7 +58,7 @@ try {
 }
 
 // 빌드마다 main.dart.js 주소를 바꿔 브라우저 캐시를 피한다.
-var marcheBuild = '20261212031306';
+var marcheBuild = '20261212032430';
 try {
   _flutter.buildConfig.builds.forEach(function (b) {
     if (b && b.mainJsPath) b.mainJsPath = b.mainJsPath + '?v=' + marcheBuild;
