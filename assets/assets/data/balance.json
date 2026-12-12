@@ -1,0 +1,32 @@
+{
+  "reveal": {
+    "radiusMeters": 10
+  },
+  "movement": {
+    "maxAccuracyMeters": 30,
+    "stopKmh": 0.5,
+    "walkMaxKmh": 15,
+    "glitchKmh": 1200,
+    "speedWindowSeconds": 30,
+    "walkJoinGapMinutes": 10,
+    "vehicleJoinMaxKm": 1000
+  },
+  "exp": {
+    "walkCellsPerExp": 1,
+    "vehicleCellsPerExp": 10
+  },
+  "level": {
+    "baseNeed": 200,
+    "needPerLevel": 200
+  },
+  "achievements": [
+    { "title": "첫 발걸음", "desc": "도보로 첫 칸 밝히기", "stat": "walk", "goal": 1 },
+    { "title": "동네 산책", "desc": "도보로 1,000칸(25,000㎡) 밝히기", "stat": "walk", "goal": 1000 },
+    { "title": "골목 탐험가", "desc": "도보로 10,000칸 밝히기", "stat": "walk", "goal": 10000 },
+    { "title": "길 위의 여행자", "desc": "이동수단으로 10,000칸 밝히기", "stat": "vehicle", "goal": 10000 },
+    { "title": "성장의 시작", "desc": "레벨 5 달성", "stat": "level", "goal": 5 },
+    { "title": "베테랑 탐험가", "desc": "레벨 10 달성", "stat": "level", "goal": 10 },
+    { "title": "동네 정복", "desc": "행정동 하나를 100% 밝히기 (2단계에서 열림)", "stat": "dong", "goal": 1, "locked": true },
+    { "title": "구 정복", "desc": "구 하나를 50% 밝히기 (2단계에서 열림)", "stat": "gu", "goal": 1, "locked": true }
+  ]
+}
